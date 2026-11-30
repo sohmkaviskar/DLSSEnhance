@@ -1,0 +1,7 @@
+target/
+*.exe
+*.dll
+*.onnx
+*.addon64
+DLSS5 Raw Files/
+presets/
