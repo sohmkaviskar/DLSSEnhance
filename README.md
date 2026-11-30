@@ -2,6 +2,8 @@
 
 A Windows x64 desktop studio and CLI application written in Rust for running **NVIDIA DLSS 5 Neural Rendering (NGX Feature 18)** on still images, image batches, and video sequences, paired with **Depth Anything V2** 3D depth estimation and tiled **4× UltraSharp** ONNX super-resolution.
 
+![DLSS 5 Studio](DLSSEnhance.jpg)
+
 ---
 
 ## Problem It Solves
